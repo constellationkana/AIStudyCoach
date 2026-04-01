@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "zsJQe95PWlQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\const\\.nuget\\packages\\llmtornado\\3.8.54\\llmtornado.3.8.54.nupkg.sha512",
+    "C:\\Users\\const\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
