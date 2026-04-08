@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AIStudyCoach")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2a9970406ecf83e988b28e427a93ba984996bc76")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f0ba09a9a49c8b7a8af15c1bef1a86497ea217a")]
 [assembly: System.Reflection.AssemblyProductAttribute("AIStudyCoach")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AIStudyCoach")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

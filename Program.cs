@@ -12,15 +12,15 @@ TornadoApi api = new TornadoApi(
 
 Conversation chat = CreateConversation(api, currentMode);
 
-Console.WriteLine("Local AI Study Coach");
+Console.WriteLine("=== Local AI Study Coach ===");
 Console.WriteLine("Type /help for commands.");
 
 while (true)
 {
     Console.WriteLine();
-    Console.WriteLine($"Current mode: {currentMode}");
+    Console.WriteLine($"[Current mode: {currentMode}]");
     Console.Write("You: ");
-    string? userInput = Console.ReadLine();
+    string? userInput = Console.ReadLine()?.Trim();
 
     if (string.IsNullOrWhiteSpace(userInput))
         continue;
@@ -31,12 +31,19 @@ while (true)
     if (userInput.Equals("/help", StringComparison.OrdinalIgnoreCase))
     {
         Console.WriteLine("Commands:");
-        Console.WriteLine("/mode tutor");
-        Console.WriteLine("/mode quiz");
-        Console.WriteLine("/mode hint");
-        Console.WriteLine("/clear");
-        Console.WriteLine("/help");
-        Console.WriteLine("/exit");
+        Console.WriteLine("  /mode tutor");
+        Console.WriteLine("  /mode quiz");
+        Console.WriteLine("  /mode hint");
+        Console.WriteLine("  /modes");
+        Console.WriteLine("  /clear");
+        Console.WriteLine("  /help");
+        Console.WriteLine("  /exit");
+        continue;
+    }
+
+    if (userInput.Equals("/modes", StringComparison.OrdinalIgnoreCase))
+    {
+        Console.WriteLine("Available modes: tutor, quiz, hint");
         continue;
     }
 
@@ -59,9 +66,15 @@ while (true)
         }
         else
         {
-            Console.WriteLine("Unknown mode.");
+            Console.WriteLine("Unknown mode. Type /modes to see available options.");
         }
 
+        continue;
+    }
+
+    if (userInput.StartsWith("/"))
+    {
+        Console.WriteLine("Unknown command. Type /help for a list of commands.");
         continue;
     }
 
@@ -84,4 +97,3 @@ static Conversation CreateConversation(TornadoApi api, string mode)
     chat.AppendSystemMessage(systemPrompt);
     return chat;
 }
-//ignore this i'm making sure the file is not empty

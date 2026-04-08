@@ -98,11 +98,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach.csproj",
+      "projectUniqueName": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach.csproj",
       "projectName": "AIStudyCoach",
-      "projectPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach.csproj",
+      "projectPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach.csproj",
       "packagesPath": "C:\\Users\\const\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\AIStudyCoach\\AIStudyCoach\\obj\\",
+      "outputPath": "C:\\Users\\const\\Downloads\\FL Files\\GitHub\\AIStudyCoach\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
